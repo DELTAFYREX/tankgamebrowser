@@ -34,7 +34,7 @@
 },{
 	"hasApp": true,
 	"secure": false,
-	"ip": "45.33.64.144/#ea",
+	"ip": "45.33.64.144",
 	"motdDefault": {
 		"name": "Arras Revitalized",
 		"description": "Made by arraslynx",
@@ -45,7 +45,7 @@
 },{
 	"hasApp": true,
 	"secure": false,
-	"ip": "http://40.233.86.177",
+	"ip": "40.233.86.177",
 	"motdDefault": {
 		"name": "Phoerras",
 		"description": "Arras on Crack",
