@@ -10,7 +10,7 @@
 		"icon": "https://deltafyrex.github.io/neroassets/2023_12_06_0za_Kleki.png"
 	}
 },{
-	"hasApp": true,
+	"hasApp": false,
 	"secure": true,
 	"ip": "arras.io",
 	"motdDefault": {
@@ -21,7 +21,7 @@
 		"icon": "https://arras.io/favicon/192x192.png"
 	}
 },{
-	"hasApp": true,
+	"hasApp": false,
 	"secure": true,
 	"ip": "diep.io",
 	"motdDefault": {
@@ -33,7 +33,7 @@
 	}
 },{
 	"hasApp": true,
-	"secure": true,
+	"secure": false,
 	"ip": "45.33.64.144/#ea",
 	"motdDefault": {
 		"name": "Arras Revitalized",
@@ -44,7 +44,7 @@
 	}
 },{
 	"hasApp": true,
-	"secure": true,
+	"secure": false,
 	"ip": "http://40.233.86.177",
 	"motdDefault": {
 		"name": "Phoerras",
