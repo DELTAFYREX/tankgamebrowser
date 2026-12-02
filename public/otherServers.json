@@ -12,12 +12,45 @@
 },{
 	"hasApp": true,
 	"secure": true,
-	"ip": "enlarged-arras-io.netlify.app",
+	"ip": "arras.io",
 	"motdDefault": {
-		"name": "Enlarged-Arras.io V3",
-		"description": "",
+		"name": "Arras.io",
+		"description": "Arras...",
 		"version": "1",
-		"tags": ["myriad"],
-		"icon": "https://enlarged-arras-io.netlify.app/img/logo.png"
+		"tags": ["arras"],
+		"icon": "https://arras.io/favicon/192x192.png"
+	}
+},{
+	"hasApp": true,
+	"secure": true,
+	"ip": "diep.io",
+	"motdDefault": {
+		"name": "Diep.io",
+		"description": "Diep...",
+		"version": "1",
+		"tags": ["diep"],
+		"icon": "https://diep.io/assets/favicon/favicon-96x96.png"
+	}
+},{
+	"hasApp": true,
+	"secure": true,
+	"ip": "45.33.64.144/#ea",
+	"motdDefault": {
+		"name": "Arras Revitalized",
+		"description": "Made by arraslynx",
+		"version": "1",
+		"tags": ["revitalized", "arras"],
+		"icon": "http://45.33.64.144/img/round.png"
+	}
+},{
+	"hasApp": true,
+	"secure": true,
+	"ip": "45.33.64.144/#ea",
+	"motdDefault": {
+		"name": "Arras Revitalized",
+		"description": "Made by arraslynx",
+		"version": "1",
+		"tags": ["revitalized", "arras"],
+		"icon": "http://45.33.64.144/img/round.png"
 	}
 }]
