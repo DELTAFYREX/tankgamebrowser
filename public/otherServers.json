@@ -45,12 +45,12 @@
 },{
 	"hasApp": true,
 	"secure": true,
-	"ip": "45.33.64.144/#ea",
+	"ip": "http://40.233.86.177",
 	"motdDefault": {
-		"name": "Arras Revitalized",
-		"description": "Made by arraslynx",
+		"name": "Phoerras",
+		"description": "Arras on Crack",
 		"version": "1",
-		"tags": ["revitalized", "arras"],
-		"icon": "http://45.33.64.144/img/round.png"
+		"tags": ["phoarras", "arras"],
+		"icon": "http://40.233.86.177/img/round.png"
 	}
 }]
